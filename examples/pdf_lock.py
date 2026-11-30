@@ -27,7 +27,7 @@ ENCRYPT = re.compile(rb"/(?:E|#45)(?:n|#6[eE])(?:c|#63)(?:r|#72)(?:y|#79)(?:p|#7
 # Only "needs a password" refuses. Certificate-based or unknown security (other codes) is accepted.
 FPDF_ERR_PASSWORD = 4
 WAIT_SECONDS = 20
-# The paper reader's limits (512 MB, 15 s): up to 3 uploads are checked at once on a 512 MB server.
+# Memory and time limits for the separate process, so one bad file can't slow down the server.
 MEMORY_BYTES = 512 * 1024 * 1024
 CPU_SECONDS = 15
 
