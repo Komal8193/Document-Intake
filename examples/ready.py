@@ -1,14 +1,14 @@
 """One "Ready to prepare" box at the top of the staff client page.
 
-Built on the server from what the page already loads (the reviewed questionnaire and the part 4
-questions), so the rules stay in one place. "Waiting" lists what still blocks preparing the return;
+Built on the server from what the page already loads (the reviewed questionnaire and the
+client's answers to questions about their uploaded files), so the rules stay in one place. "Waiting" lists what still blocks preparing the return;
 "Look at" lists answers a preparer should read first. Each line says which tab holds the details.
 """
 
 import datetime
 
 NOTE = {"not_this_year": "client says it doesn't apply in 2026", "wont_get": "client says they can't get it"}
-# Important No answers (plan doc, Part 5).
+# "No" answers that a preparer should always look at.
 IMPORTANT_NO = {
     "P9": "Not everyone on the return has a Social Security number or ITIN",
     "H2": "Not everyone had health coverage all year (check the state penalty)",
