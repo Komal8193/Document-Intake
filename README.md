@@ -6,6 +6,28 @@ I'm a Staff Accountant on a Tax Team. I designed and built a secure client intak
 
 Every tax season we spent too much time chasing clients for documents and answers. I wanted one place where a client answers the questions, uploads their documents and can see what is still missing, with staff seeing the same picture.
 
+
+## How it works
+
+```mermaid
+flowchart TD
+    A["Staff add the client"] --> B["Client signs in with a 6-digit code sent by email"]
+    B --> C["Client answers the tax questionnaire<br/>online, or on a paper form scanned back in"]
+    C --> D["The answers build the client's own document checklist"]
+    D --> E["Client uploads documents"]
+    D --> K["Client explains any missing document<br/>doesn't apply, can't get it, or will send later"]
+    E --> F["AI reads each document and suggests<br/>what it is and whose it is"]
+    F --> G{"Fixed rules check<br/>the AI's suggestion"}
+    G -- "Clear" --> H["Marked Received"]
+    G -- "Unclear" --> I["Staff check it by hand"]
+    G -- "Blank or can't be opened" --> J["Client is asked for a new copy"]
+    I --> H
+    J --> E
+    H --> L{"Everything received<br/>or explained?"}
+    K --> L
+    L -- "Yes" --> M["Staff see: Ready to prepare"]
+    L -- "No" --> N["Staff see what is still waiting"]
+```
 ## What it does
 
 **Client portal**
