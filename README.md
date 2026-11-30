@@ -29,7 +29,7 @@ I'm not a programmer. I worked as the product owner:
 - Designed the screens and how clients and staff use them
 - Wrote the questionnaire (about 230 questions), the document checklists and the rules behind them
 - Set the security and privacy rules
-- Wrote 687 acceptance checks and tested every step myself on a practice site with made-up data
+- Set about 690 acceptance checks (drafted with AI, reviewed by me) and tested every step myself on a practice site with made-up data
 - Set up the hosting and database accounts
 - Made and logged every decision
 
