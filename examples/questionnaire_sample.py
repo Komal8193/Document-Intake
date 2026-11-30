@@ -41,7 +41,14 @@ QUESTIONS = [
             {"value": "no", "label": "No"},
             {"value": "unsure", "label": "Not sure"},
         ],
-        "show": {"key": "W3", "eq": "yes"},
+               "show": {"key": "W3", "eq": "yes"},
+    },
+    {
+        "id": "P12",
+        "section": "IRS and identity",
+        "label": "Did you get a letter or notice from the IRS or a state tax agency?",
+        "type": "choice",
+        "options": [{"value": "yes", "label": "Yes"}, {"value": "no", "label": "No"}],
     },
 ]
 
