@@ -1,4 +1,4 @@
-"""Part 5: the "Ready to prepare" box rules. Made-up data only."""
+"""Tests for the "Ready to prepare" box rules. Made-up data only."""
 
 from ready import ready_summary
 
