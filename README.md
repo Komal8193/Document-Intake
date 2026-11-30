@@ -30,10 +30,10 @@ I'm not a programmer. I worked as the product owner:
 - Wrote the questionnaire (about 230 questions), the document checklists and the rules behind them
 - Set the security and privacy rules
 - Wrote 687 acceptance checks and tested every step myself on a practice site with made-up data
-- Set up the hosting, database and email accounts
+- Set up the hosting and database accounts
 - Made and logged every decision
 
-The code was written with the help of claude. I explained each step, reviewed the result and tried it myself before accepting it. The project has about 2,900 automated tests.
+The code was written with the help of AI coding tools (Claude and ChatGPT). I explained each step, reviewed the result and tried it myself before accepting it. The project has about 2,900 automated tests.
 
 ## Built with
 
