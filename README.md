@@ -65,4 +65,4 @@ The `examples` folder has a few small pieces of the project. They are excerpts, 
 
 ## Status
 
-Eight of 12 build steps are done. A pilot with a few clients is planned for January 2027, after a security review.
+Eight of 12 build steps are done and working on a practice site with made-up data. It has not been used with real clients.
