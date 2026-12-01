@@ -1,6 +1,6 @@
 # Client intake portal for a CPA firm
 
-I'm a Staff Accountant on a Tax Team. I designed and built a secure client intake system for a small tax firm, using AI coding tools to write the code. This repository is a showcase: a short description, a demo, my key decisions and a few example files. The full project stays private because it belongs to the firm.
+I'm a Staff Accountant on a tax team. As a personal project, I designed and built a secure client intake system for small tax firms, using AI coding tools to write the code. It has not been used with real clients. This repository is a showcase: a short description, a demo, my key decisions and a few example files. I'm keeping the full source code private while the project is in development.
 
 ## The problem
 
